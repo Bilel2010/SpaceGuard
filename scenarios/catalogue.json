@@ -1,0 +1,8 @@
+{
+  "normal": {"description":"Aucune injection", "primary_expected":null},
+  "loss": {"description":"Trame 3 supprimée", "primary_expected":"GAP"},
+  "duplicate": {"description":"Trame 3 répétée", "primary_expected":"DUPLICATE"},
+  "replay": {"description":"Trame 1 répétée après trame 5", "primary_expected":"OLD_SEQUENCE"},
+  "corruption": {"description":"Température de trame 3 modifiée sans recalcul HMAC", "primary_expected":"BAD_HMAC"},
+  "outage": {"description":"Trames 3 à 6 supprimées", "primary_expected":"TIMEOUT"}
+}

@@ -1,0 +1,33 @@
+test_eclipse (tests.test_03_satellite.SatelliteTests.test_eclipse) ... ok
+test_energy (tests.test_03_satellite.SatelliteTests.test_energy) ... ok
+test_reproducibility (tests.test_03_satellite.SatelliteTests.test_reproducibility) ... ok
+test_bad_payload (tests.test_04_protocol.ProtocolTests.test_bad_payload) ... ok
+test_bad_timestamp (tests.test_04_protocol.ProtocolTests.test_bad_timestamp) ... ok
+test_canonical_order (tests.test_04_protocol.ProtocolTests.test_canonical_order) ... ok
+test_duplicate_key (tests.test_04_protocol.ProtocolTests.test_duplicate_key) ... ok
+test_invalid_json (tests.test_04_protocol.ProtocolTests.test_invalid_json) ... ok
+test_sequence (tests.test_04_protocol.ProtocolTests.test_sequence) ... ok
+test_change_counter (tests.test_05_security.SecurityTests.test_change_counter) ... ok
+test_change_data (tests.test_05_security.SecurityTests.test_change_data) ... ok
+test_change_id (tests.test_05_security.SecurityTests.test_change_id) ... ok
+test_round_trip (tests.test_05_security.SecurityTests.test_round_trip) ... ok
+test_wrong_key (tests.test_05_security.SecurityTests.test_wrong_key) ... ok
+test_exchange (tests.test_06_transport.UDPTests.test_exchange) ... ok
+test_counts (tests.test_07_channel.ChannelTests.test_counts) ... ok
+test_same_seed (tests.test_07_channel.ChannelTests.test_same_seed) ... ok
+test_all_scenarios (tests.test_08_detector.DetectorTests.test_all_scenarios) ... ok
+test_expected_no_contact (tests.test_08_detector.DetectorTests.test_expected_no_contact) ... ok
+test_rejected_does_not_advance_state (tests.test_08_detector.DetectorTests.test_rejected_does_not_advance_state) ... ok
+test_timeout_recovery (tests.test_08_detector.DetectorTests.test_timeout_recovery) ... ok
+test_udp_campaign (tests.test_08_detector.DetectorTests.test_udp_campaign) ... ok
+test_unexpected_session (tests.test_08_detector.DetectorTests.test_unexpected_session) ... ok
+test_export (tests.test_09_evaluation.EvalTests.test_export) ... ok
+test_not_always_perfect (tests.test_09_evaluation.EvalTests.test_not_always_perfect) ... ok
+test_report (tests.test_09_evaluation.EvalTests.test_report) ... ok
+test_deterministic_dataset (tests.test_10_learning.LearningTests.test_deterministic_dataset) ... ok
+test_independent_test (tests.test_10_learning.LearningTests.test_independent_test) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.553s
+
+OK

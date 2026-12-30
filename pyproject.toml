@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spaceguard-academic"
+version = "1.0.0"
+description = "Simulation de télémétrie sécurisée et détection d'anomalies"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["spaceguard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

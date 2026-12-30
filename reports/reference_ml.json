@@ -1,0 +1,32 @@
+{
+  "features": [
+    "mean_latency_ms",
+    "jitter_ms",
+    "mean_interval_s",
+    "loss_ratio"
+  ],
+  "train_normal": 400,
+  "test_normal": 180,
+  "test_anomalous": 60,
+  "isolation_forest": {
+    "tp": 42,
+    "tn": 174,
+    "fp": 6,
+    "fn": 18,
+    "precision": 0.875,
+    "recall": 0.7,
+    "f1": 0.7777777777777778,
+    "false_positive_rate": 0.03333333333333333
+  },
+  "threshold_baseline": {
+    "tp": 54,
+    "tn": 180,
+    "fp": 0,
+    "fn": 6,
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.9473684210526315,
+    "false_positive_rate": 0.0
+  },
+  "note": "Test ind\u00e9pendant synth\u00e9tique; ne valide ni HMAC ni performance r\u00e9elle en orbite."
+}
